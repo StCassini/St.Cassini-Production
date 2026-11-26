@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "St.Cassini",
+    "description": "Ideamlism is that you will probably never receive something back but nonetheless still decide to give."
+  },
+  "nav": {
+    "brand": "St.Cassini",
+    "about": "About",
+    "works": "Works",
+    "writing": "Writing",
+    "contact": "Contact"
+  },
+  "hero": {
+    "index": "01 / 05",
+    "eyebrow": "St.Cassini — Personal Site",
+    "statement": "Ideamlism is that you will probably never receive something back but nonetheless still decide to give.",
+    "statementCn": "理想主义是：明知很可能永远得不到回报，却仍然选择给予。",
+    "scrollHint": "Scroll"
+  },
+  "about": {
+    "index": "02 / 05",
+    "label": "About",
+    "title": "在尺度里找一个位置",
+    "paragraphs": [
+      "我做设计与叙事，习惯先确定尺度，再决定细节。一个小东西放进四千万年的坐标里会变成什么样，是我反复回到的问题。",
+      "比起把东西做满，我更在意它是否站得住：结构是否诚实，边缘是否干净，删掉之后还剩不剩下什么。",
+      "这里放我的作品、笔记和一些还没想清楚的念头。它们不构成一个完整的自述，只是一些坐标。"
+    ],
+    "facts": [
+      { "k": "Base", "v": "Earth, Northern Hemisphere" },
+      { "k": "Field", "v": "Design / Narrative / Systems" },
+      { "k": "Since", "v": "2026" }
+    ]
+  },
+  "works": {
+    "index": "03 / 05",
+    "label": "Works",
+    "title": "作品",
+    "note": "Selected projects. 这里是精选作品列表。",
+    "items": [
+      {
+        "no": "001",
+        "title": "《创伤》",
+        "subtitle": "长篇叙事 / Long-form narrative",
+        "year": "2026",
+        "note": "关于休眠、碎片与一段六十年的坠落。",
+        "link": ""
+      },
+      {
+        "no": "002",
+        "title": "St.Cassini Production",
+        "subtitle": "个人网站 / Personal site",
+        "year": "2026",
+        "note": "你正在看的这个站。单页长滚动，背景色随滚动连续过渡。",
+        "link": ""
+      },
+      {
+        "no": "003",
+        "title": "待填项目",
+        "subtitle": "Placeholder / 在 CMS 里替换",
+        "year": "—",
+        "note": "这是一条占位条目，用来预览列表的排版效果。",
+        "link": ""
+      }
+    ]
+  },
+  "writing": {
+    "index": "04 / 05",
+    "label": "Writing",
+    "title": "笔记",
+    "note": "零散的想法与创作札记。",
+    "items": [
+      {
+        "date": "2026-11-26",
+        "title": "关于尺度的第二次笔记",
+        "excerpt": "把一件事放进足够大的坐标里，它的重量会变，但不会消失。",
+        "link": ""
+      },
+      {
+        "date": "2026-10-22",
+        "title": "《创伤》创作札记：碎片与重置",
+        "excerpt": "十六枚碎片，每 127 洛斯维因年做一次时间隔离重置。为什么是十六，为什么不是十五。",
+        "link": ""
+      },
+      {
+        "date": "2026-09-14",
+        "title": "占位条目",
+        "excerpt": "这是一条占位笔记，用来预览列表排版。请在 CMS 里替换或删除。",
+        "link": ""
+      }
+    ]
+  },
+  "contact": {
+    "index": "05 / 05",
+    "label": "Contact",
+    "title": "联系方式",
+    "lead": "有事写信。我会看，但不一定立刻回。",
+    "links": [
+      { "label": "Email", "value": "Cassini18906416@Outlook.com", "href": "mailto:Cassini18906416@Outlook.com" },
+      { "label": "GitHub", "value": "github.com/StCassini", "href": "https://github.com/StCassini" },
+      { "label": "Bilibili", "value": "space.bilibili.com/（待填）", "href": "https://space.bilibili.com/" }
+    ]
+  },
+  "footer": {
+    "epochLabel": "Unix time since 1970-01-01 00:00:00 UTC",
+    "epochNote": "这个数字每秒增加 1，从 1970 年那个零点开始，一直数到现在。",
+    "copyright": "© 2026 St.Cassini"
+  }
+}

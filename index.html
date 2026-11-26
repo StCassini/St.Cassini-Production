@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>St.Cassini</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#051daa">
+
+<link rel="preload" href="fonts/gt-standard-l-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<!-- 背景色层：随滚动连续过渡 -->
+<div class="page-bg" data-bg-layer aria-hidden="true"></div>
+<!-- 细颗粒噪点，压住纯色背景的塑料感 -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- 顶部导航 -->
+<header class="nav" data-nav>
+  <a class="nav__brand" href="#hero"><span data-t="nav.brand">St.Cassini</span></a>
+
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#about"><span data-t="nav.about">About</span></a>
+    <a href="#works"><span data-t="nav.works">Works</span></a>
+    <a href="#writing"><span data-t="nav.writing">Writing</span></a>
+    <a href="#contact"><span data-t="nav.contact">Contact</span></a>
+  </nav>
+
+  <div class="nav__meta">
+    <span class="nav__sec" data-nav-section>01 / 05</span>
+    <span class="nav__dot" aria-hidden="true"></span>
+  </div>
+  <div class="nav__progress" aria-hidden="true"><i data-progress></i></div>
+</header>
+
+<main>
+
+  <!-- ══════════ 01 HERO ══════════ -->
+  <section class="sec sec--hero" id="hero" data-bg="#051daa" data-sec="01">
+    <div class="wire" aria-hidden="true"><i class="wire__pulse"></i></div>
+
+    <div class="sec__inner">
+      <div class="sec__head">
+        <span class="label" data-t="hero.index">01 / 05</span>
+        <span class="label label--dim" data-t="hero.eyebrow">St.Cassini — Personal Site</span>
+      </div>
+
+      <h1 class="hero__statement" data-reveal-words data-t="hero.statement">Ideamlism is that you will probably never receive something back but nonetheless still decide to give.</h1>
+
+      <p class="hero__cn" data-reveal data-t="hero.statementCn">理想主义是：明知很可能永远得不到回报，却仍然选择给予。</p>
+
+      <div class="hero__foot">
+        <a class="scrollcue" href="#about" data-reveal>
+          <span class="scrollcue__txt" data-t="hero.scrollHint">Scroll</span>
+          <span class="scrollcue__line" aria-hidden="true"><i></i></span>
+        </a>
+        <ol class="hero__index" data-reveal>
+          <li><span>01</span>About</li>
+          <li><span>02</span>Works</li>
+          <li><span>03</span>Writing</li>
+          <li><span>04</span>Contact</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ 02 ABOUT ══════════ -->
+  <section class="sec sec--about" id="about" data-bg="#7000a9" data-sec="02">
+    <div class="wire" aria-hidden="true"><i class="wire__pulse"></i></div>
+
+    <div class="sec__inner">
+      <div class="sec__head">
+        <span class="label" data-t="about.index">02 / 05</span>
+        <span class="label label--dim" data-t="about.label">About</span>
+      </div>
+
+      <h2 class="sec__title" data-reveal data-t="about.title">在尺度里找一个位置</h2>
+
+      <div class="about__grid">
+        <div class="about__body" data-about-body></div>
+        <dl class="about__facts" data-about-facts></dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ 03 WORKS ══════════ -->
+  <section class="sec sec--works" id="works" data-bg="#b2005b" data-sec="03">
+    <div class="wire" aria-hidden="true"><i class="wire__pulse"></i></div>
+
+    <div class="sec__inner">
+      <div class="sec__head">
+        <span class="label" data-t="works.index">03 / 05</span>
+        <span class="label label--dim" data-t="works.label">Works</span>
+      </div>
+
+      <h2 class="sec__title" data-reveal data-t="works.title">作品</h2>
+      <p class="sec__note" data-reveal data-t="works.note"></p>
+
+      <ul class="works" data-works-list></ul>
+    </div>
+  </section>
+
+  <!-- ══════════ 04 WRITING ══════════ -->
+  <section class="sec sec--writing" id="writing" data-bg="#00632e" data-sec="04">
+    <div class="wire" aria-hidden="true"><i class="wire__pulse"></i></div>
+
+    <div class="sec__inner">
+      <div class="sec__head">
+        <span class="label" data-t="writing.index">04 / 05</span>
+        <span class="label label--dim" data-t="writing.label">Writing</span>
+      </div>
+
+      <h2 class="sec__title" data-reveal data-t="writing.title">笔记</h2>
+      <p class="sec__note" data-reveal data-t="writing.note"></p>
+
+      <ul class="writing" data-writing-list></ul>
+    </div>
+  </section>
+
+  <!-- ══════════ 05 CONTACT ══════════ -->
+  <section class="sec sec--contact" id="contact" data-bg="#b03400" data-sec="05">
+    <div class="wire" aria-hidden="true"><i class="wire__pulse"></i></div>
+
+    <div class="sec__inner">
+      <div class="sec__head">
+        <span class="label" data-t="contact.index">05 / 05</span>
+        <span class="label label--dim" data-t="contact.label">Contact</span>
+      </div>
+
+      <h2 class="sec__title" data-reveal data-t="contact.title">联系方式</h2>
+      <p class="sec__note" data-reveal data-t="contact.lead"></p>
+
+      <ul class="contact" data-contact-list></ul>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER · UNIX TIME ══════════ -->
+  <footer class="epoch" id="epoch" data-bg="#0f0f0f" data-sec="06">
+    <div class="sec__inner epoch__inner">
+      <span class="label" data-t="footer.epochLabel">Unix time since 1970-01-01 00:00:00 UTC</span>
+
+      <div class="epoch__num" data-epoch aria-live="off">
+        <span data-epoch-digits>0000000000</span>
+      </div>
+
+      <p class="epoch__note" data-t="footer.epochNote"></p>
+
+      <div class="epoch__foot">
+        <span class="label label--dim" data-t="footer.copyright">© 2026 St.Cassini</span>
+        <a class="label label--dim epoch__top" href="#hero">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<noscript>
+  <div class="noscript">This site needs JavaScript to load its text.</div>
+</noscript>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>

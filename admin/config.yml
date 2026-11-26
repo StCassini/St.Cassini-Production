@@ -1,0 +1,138 @@
+# ============================================================
+# Decap CMS 配置
+# 改完提交到 main 分支，Cloudflare Pages 会自动重新部署
+# ============================================================
+
+backend:
+  name: github
+  # ↓ 改成你实际新建的仓库
+  repo: StCassini/st-cassini-production
+  branch: main
+  # ↓ 改成你部署的 OAuth 代理地址（见 README「编辑后台」）
+  base_url: https://stcassini-oauth.example.workers.dev
+  auth_endpoint: auth
+
+# 编辑器语言
+locale: zh_Hans
+
+# 图片上传：以后要放作品配图就传到这里
+media_folder: "uploads"
+public_folder: "/uploads"
+
+# 只有被加进仓库 Collaborators 的 GitHub 账号才能登录改动
+publish_mode: simple
+
+collections:
+  - name: site
+    label: 网站内容
+    label_singular: 页面文字
+    description: 全站所有文字都在这里改，保存后约 1 分钟自动上线
+    files:
+      - name: site
+        label: 全站文字
+        file: content/site.json
+        fields:
+          - label: 站点信息
+            name: meta
+            widget: object
+            fields:
+              - { label: 浏览器标题, name: title, widget: string }
+              - { label: 站点描述, name: description, widget: text }
+
+          - label: 导航
+            name: nav
+            widget: object
+            fields:
+              - { label: 品牌名, name: brand, widget: string }
+              - { label: 关于, name: about, widget: string }
+              - { label: 作品, name: works, widget: string }
+              - { label: 笔记, name: writing, widget: string }
+              - { label: 联系, name: contact, widget: string }
+
+          - label: 首屏
+            name: hero
+            widget: object
+            fields:
+              - { label: 编号, name: index, widget: string }
+              - { label: 小标题, name: eyebrow, widget: string }
+              - { label: 大字宣言（英文）, name: statement, widget: text }
+              - { label: 中文副标, name: statementCn, widget: text }
+              - { label: 滚动提示, name: scrollHint, widget: string }
+
+          - label: 关于
+            name: about
+            widget: object
+            fields:
+              - { label: 编号, name: index, widget: string }
+              - { label: 标签, name: label, widget: string }
+              - { label: 标题, name: title, widget: string }
+              - label: 正文段落
+                name: paragraphs
+                widget: list
+                field: { label: 段落, name: p, widget: text }
+              - label: 档案条目
+                name: facts
+                widget: list
+                fields:
+                  - { label: 键, name: k, widget: string }
+                  - { label: 值, name: v, widget: string }
+
+          - label: 作品
+            name: works
+            widget: object
+            fields:
+              - { label: 编号, name: index, widget: string }
+              - { label: 标签, name: label, widget: string }
+              - { label: 标题, name: title, widget: string }
+              - { label: 说明, name: note, widget: text }
+              - label: 作品列表
+                name: items
+                widget: list
+                fields:
+                  - { label: 序号, name: no, widget: string }
+                  - { label: 名称, name: title, widget: string }
+                  - { label: 副标, name: subtitle, widget: string }
+                  - { label: 年份, name: year, widget: string }
+                  - { label: 简述, name: note, widget: text }
+                  - { label: 链接, name: link, widget: string, required: false }
+
+          - label: 笔记
+            name: writing
+            widget: object
+            fields:
+              - { label: 编号, name: index, widget: string }
+              - { label: 标签, name: label, widget: string }
+              - { label: 标题, name: title, widget: string }
+              - { label: 说明, name: note, widget: text }
+              - label: 文章列表
+                name: items
+                widget: list
+                fields:
+                  - { label: 日期, name: date, widget: string }
+                  - { label: 标题, name: title, widget: string }
+                  - { label: 摘要, name: excerpt, widget: text }
+                  - { label: 链接, name: link, widget: string, required: false }
+
+          - label: 联系
+            name: contact
+            widget: object
+            fields:
+              - { label: 编号, name: index, widget: string }
+              - { label: 标签, name: label, widget: string }
+              - { label: 标题, name: title, widget: string }
+              - { label: 引导语, name: lead, widget: text }
+              - label: 联系方式
+                name: links
+                widget: list
+                fields:
+                  - { label: 名称, name: label, widget: string }
+                  - { label: 显示文本, name: value, widget: string }
+                  - { label: 跳转链接, name: href, widget: string }
+
+          - label: 页脚
+            name: footer
+            widget: object
+            fields:
+              - { label: 时间戳标签, name: epochLabel, widget: string }
+              - { label: 时间戳说明, name: epochNote, widget: text }
+              - { label: 版权, name: copyright, widget: string }
